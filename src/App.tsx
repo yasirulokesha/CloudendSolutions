@@ -2,6 +2,7 @@ import "./App.css";
 import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
 import worldmap from "../public/worldmap.png";
+import { CalendarDays, Phone } from "lucide-react";
 
 type ShowcaseItem = {
   id: string;
@@ -296,8 +297,7 @@ const STUDIO_OFFICE_IMAGE = worldmap;
 const FOOTER_RIDGE_IMAGE =
   "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2000&q=80";
 
-const ENQUIRY_ENDPOINT =
-  "http://localhost:3001/api/enquiry";
+const ENQUIRY_ENDPOINT = "http://localhost:3001/api/enquiry";
 
 export function App() {
   const [heroUrlInput, setHeroUrlInput] = useState("");
@@ -444,7 +444,7 @@ export function App() {
                   href="#contact"
                   className="inline-flex items-center gap-1.5 rounded-full bg-[#111315] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#272B30]"
                 >
-                  <span className="text-[11px]">📞</span>
+                  <span className="text-[11px]"><Phone className="h-3 w-3" /></span>
                   <span>Book a call</span>
                 </a>
               </div>
@@ -1135,11 +1135,11 @@ export function App() {
 
               <div className="mt-8">
                 <a
-                  href="tel:+94713789640"
+                  href="tel:+94710641400"
                   className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-xs font-semibold text-[#111315] shadow-xs transition-transform hover:scale-[1.02]"
                 >
-                  <span>📅</span>
-                  <span>Call +94 71 378 9640</span>
+                  <CalendarDays />
+                  <span>Call +94 71 064 1400</span>
                 </a>
               </div>
             </div>
@@ -1174,11 +1174,15 @@ export function App() {
                     disabled={contactSending}
                     className="shrink-0 rounded-full bg-[#111315] px-4 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#272B30] disabled:opacity-60"
                   >
-                    {contactSending
-                      ? "Sending..."
-                      : contactSubmitted
-                        ? "Sent ✓"
-                        : "📞 Send"}
+                    {contactSending ? (
+                      "Sending..."
+                    ) : contactSubmitted ? (
+                      "Sent ✓"
+                    ) : (
+                      <div className="flex items-center gap-1">
+                        <Phone className="h-3 w-3" /> Send
+                      </div>
+                    )}
                   </button>
                 </div>
                 <p
@@ -1246,10 +1250,10 @@ export function App() {
                     </a>
                   </nav>
                   <a
-                    href="tel:+94713789640"
+                    href="tel:+94710641400"
                     className="text-xs font-medium text-[#16A8F8] hover:underline"
                   >
-                    +94 71 378 9640
+                    +94 71 064 1400
                   </a>
                 </div>
               </div>

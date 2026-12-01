@@ -463,10 +463,10 @@ export function App() {
 
             <div className="flex items-center gap-4">
               <a
-                href="tel:+94713789640"
+                href="tel:+94710641400"
                 className="hidden text-xs font-medium text-zinc-400 transition-colors hover:text-white sm:inline-block"
               >
-                +94 71 378 9640
+                +94 71 064 1400
               </a>
               <motion.a
                 href="#contact"
@@ -1091,10 +1091,10 @@ export function App() {
               </span>
               <span>•</span>
               <a
-                href="tel:+94713789640"
+                href="tel:+94710641400"
                 className="font-medium text-zinc-200 hover:text-white"
               >
-                Contact Sales: +94 71 378 9640 →
+                Contact Sales: +94 71 064 1400 →
               </a>
             </motion.div>
           </AnimatePresence>
@@ -1110,10 +1110,10 @@ export function App() {
                 Galle 8000, Sri Lanka
               </p>
               <a
-                href="tel:+94713789640"
+                href="tel:+94710641400"
                 className="block text-xs font-medium text-zinc-300 hover:text-white"
               >
-                +94 71 378 9640
+                +94 71 064 1400
               </a>
               <div className="flex items-center gap-2.5 pt-2">
                 <img
